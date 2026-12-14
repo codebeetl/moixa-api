@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=68", "wheel"]
+requires = ["setuptools>=84.2.1", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -8,14 +8,14 @@ version = "0.2.0"
 description = "Unofficial Python client for the Moixa GridShare API inferred from APK analysis"
 readme = "README.md"
 requires-python = ">=3.10"
-dependencies = ["requests>=2.34.2", "pycognito", "aws-requests-auth", "boto3>=1.43.40"]
+dependencies = ["requests>=2.34.2", "pycognito>=2024.5.1", "aws-requests-auth>=0.4.3", "boto3>=1.42.97"]
 authors = [{name = "codebeetl"}]
 
 [project.scripts]
 moixa = "moixa_api.cli:main"
 
 [project.optional-dependencies]
-dev = ["pytest>=9.1.1"]
+dev = ["pytest>=9.2.0"]
 
 [tool.setuptools]
 packages = ["moixa_api"]
